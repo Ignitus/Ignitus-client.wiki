@@ -1,4 +1,11 @@
-<img src="https://imgur.com/b0y65se.gif" width="150">
+<div align="center">
+    <img src="https://imgur.com/b0y65se.gif" width="150">
+    <h1>Ignitus</h1>
+    <p>
+        <b>A Non-Profit Organization for the welfare of student community.</b>
+    </p>
+</div>
+
 
 [![forthebadge](https://forthebadge.com/images/badges/powered-by-responsibility.svg)](https://forthebadge.com)
 [![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com)
