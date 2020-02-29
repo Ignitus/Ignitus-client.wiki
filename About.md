@@ -31,16 +31,14 @@ We aim to serve a larger student community in future.
 A large number of students across the world can learn from experiences of each and every student and inputs, helping newcomers by answering their Queries related to M.S, Research internships, SOP etc.
 
 Team Ignitus boasts of a dedicated workforce from **Boston**, **Miami**, **Pittsburgh**, **Madrid**, **Houston**, **Munich**, **Princeton**, **Los Angeles**, **Vancouver** and different parts of India.
-For more information about the organisation please visit - AngelList, Blog, Facebook.
-Feel free to browse through www.ignitus.org 
 
-You can find us at mentioned platforms:
+To know more about Ignitus feel free to browse. 
 
-[Ignitus AngelList](https://angel.co/ignitus-2)
-
-[Ignitus Facebook](https://www.facebook.com/Ignitus.org/).
-
-[Ignitus Medium](https://medium.com/ignitus/ignitus-connecting-students-with-opportunities-61f08e19861c).
+* [Careers](https://angel.co/ignitus-2/jobs)
+* [Blog](https://medium.com/ignitus/ignitus-connecting-students-with-opportunities-61f08e19861c)
+* [Facebook](https://www.facebook.com/Ignitus.org/)
+* [Slack](http://ignitus.slack.com)
+* [Website](http://www.ignitus.org)
 
 Here is our [Slack](https://goo.gl/YW2Ajr) Channel.
 
@@ -52,24 +50,14 @@ Few Blogs Posts on Ignitus that can help you better Understand it's Mission :
 * [Introducing Ignitus Scholar](https://medium.com/@afelio_22020/introducing-ignitus-scholar-6b0c677ba9d7)
 * [Ignitus Woo Tech](https://medium.com/@gargdeepika146/ignitus-woo-tech-d68e0174cc75)
 
-Ignitus YouTube - 
+Ignitus YouTube 
 * [Why Ignitus?](https://www.youtube.com/watch?v=bIR4xi1ZLvQ)
 * [Ignitus Scholar Presentation](https://www.youtube.com/watch?v=P_01fzigkPs&t=270s)
 * [Ignitus (A Non-Profit Organization)](https://www.youtube.com/watch?v=2IU_Paf2nF0)
 * [Culture At Ignitus](https://www.youtube.com/watch?v=NhU-9cNM1h0)
 
-Ignitus Quora - 
+Ignitus Quora 
 * [What are Ignitus and WooTech about?](https://www.quora.com/What-are-Ignitus-and-WooTech-about)
 * [What is Ignitus and Ignitus Scholars?](https://www.quora.com/What-is-Ignitus-and-Ignitus-Scholars)
 
-This Repository is powered by 
 
-![alt tag](https://travis-ci.com/images/logos/TravisCI-Full-Color-light.png
-)
-
-![alt tag](http://i1.wp.com/seanshadmand.com/wp-content/uploads/2015/02/heroku-logo.jpg?resize=248%2C225
-)
-
-![alt tag](https://cdn-images-1.medium.com/max/788/1*lUNmBw_oyS2ADWqZs4DLOA.png)
-
-# Thank You!
