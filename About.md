@@ -31,20 +31,18 @@ We aim to serve a larger student community in future.
 A large number of students across the world can learn from experiences of each and every student and inputs, helping newcomers by answering their Queries related to M.S, Research internships, SOP etc.
 
 Team Ignitus boasts of a dedicated workforce from **Boston**, **Miami**, **Pittsburgh**, **Madrid**, **Houston**, **Munich**, **Princeton**, **Los Angeles**, **Vancouver** and different parts of India.
-For more information about the organization please visit - AngelList, Blog, Facebook.
+For more information about the organisation please visit - AngelList, Blog, Facebook.
 Feel free to browse through www.ignitus.org 
 
-And meet Team Ignitus at https://angel.co/ignitus-2.
+You can find us at mentioned platforms:
 
-Ignitus [Facebook](https://www.facebook.com/Ignitus.org/).
+[Ignitus AngelList](https://angel.co/ignitus-2)
 
-Ignitus [Medium](https://medium.com/ignitus/ignitus-connecting-students-with-opportunities-61f08e19861c).
+[Ignitus Facebook](https://www.facebook.com/Ignitus.org/).
 
-Link to Join Ignitus [Slack](https://goo.gl/YW2Ajr) Channel.
+[Ignitus Medium](https://medium.com/ignitus/ignitus-connecting-students-with-opportunities-61f08e19861c).
 
-If you want to help Ignitus as an Intern please follow the [Link](https://angel.co/ignitus-2/jobs)
-
-And the best part is that Ignitus is Non-Profit Everyone is welcome to the community.
+Here is our [Slack](https://goo.gl/YW2Ajr) Channel.
 
 
 Few Blogs Posts on Ignitus that can help you better Understand it's Mission :
