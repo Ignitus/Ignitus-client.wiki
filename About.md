@@ -45,7 +45,7 @@ To know more about Ignitus feel free to browse.
 * [Slack](http://ignitus.slack.com)
 * [Website](http://www.ignitus.org)
 
-Here is our [Slack](https://goo.gl/YW2Ajr) Channel.
+Here is our [Slack](https://bit.ly/JoinIgnitusSlack) Channel.
 
 
 Few Blogs Posts on Ignitus that can help you better Understand it's Mission :
