@@ -40,13 +40,13 @@
 ## Readability & Formatting
 
 * Please move all `relative imports` after `absolute imports`.
-* CSS properties should be ordered in alphabetical order. 
 * Please don't use `IDS` in `html` tags.
 * Please use semantic `classNames` that makes some sense about the content inside them.
 * Please use `rem` everywhere instead of `em`, `px`, `vw`.
 * Colours should be written in `hexadecimal` form and should be picked from `colors.ts`, if it is not present there then create a new `const` for that colour. 
 * Please avoid `inline-styles`.
-  
+* CSS properties should be ordered in alphabetical order. 
+
 > 
 >     background,
 >     border,
