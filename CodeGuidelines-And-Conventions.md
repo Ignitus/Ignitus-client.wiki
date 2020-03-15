@@ -11,7 +11,7 @@
 * Use camelCase for property names and local variables.
 * Use `ignitus-PascalCase` for `directories`. e.g - `ignitus-CoreTeam`, `ignitus-AboutPage`.
 
-## Icons
+## Icons 🎨
 * Use SVG Icons defined in `ignitus-Icons`, if you don't find the icon you want to use download its SVG from `fontAwesome/Material-icons`, please don't forget to give them credits by leaving a comment in the file.
  
 
