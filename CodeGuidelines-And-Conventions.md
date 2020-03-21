@@ -14,6 +14,8 @@
 ## Icons 🎨
 * Use SVG Icons defined in `ignitus-Icons`, if you don't find the icon you want to use download its SVG from `fontAwesome/Material-icons`, please don't forget to give them credits by leaving a comment in the file.
  
+## Types ★
+* Please name Types in `PascalCase`. e.g - [Types](https://github.com/Ignitus/Ignitus-client/blob/master/src/ignitus-AboutPage/ignitus-CoreTeam/types.ts) `TeamItemProps` is written in `PascalCase`.
 
 ## Folder Structure ★
 
@@ -60,3 +62,8 @@
 ## Error
 
 * If you get any err similar to this Node `SASS` could not find a binding for your current environment, try switching node version to `v8.16.2`.
+
+### Design-kit (http://www.ignitus.org/interface)
+
+**IMP:**  Please use `buttons`, `typography`, `colors`, `navigation` `components` etc. defined in the design-kit.
+
