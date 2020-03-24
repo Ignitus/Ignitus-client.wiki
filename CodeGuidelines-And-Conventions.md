@@ -9,7 +9,7 @@
 * Use camelCase for `className`.
 * Use camelCase for function and method names.
 * Use camelCase for property names and local variables.
-* Use camelCase for defining name of `Component` & and `file` that holds that component.
+* Use PascalCase for defining name of `Component` & and `file` that holds that component.
 * Use `ignitus-PascalCase` for `directories`. e.g - `ignitus-CoreTeam`, `ignitus-AboutPage`.
 
 ## Icons 🎨
