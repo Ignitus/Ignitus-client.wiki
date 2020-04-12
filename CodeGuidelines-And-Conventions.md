@@ -67,5 +67,5 @@
 
 ### Design-kit (http://www.ignitus.org/interface)
 
-**IMP:**  Please use `buttons`, `typography`, `colors`, `navigation` `components` etc. defined in the design-kit.
+**IMP:**  Please use `buttons`, `typography`, `colors`, `navigation` `components` etc. defined in the design-kit. if you are building a whole new section, try to divide that into atoms, molecules, etc and add them in the design kit and use it from there. 
 
