@@ -13,7 +13,8 @@
 * Use `ignitus-PascalCase` for `directories`. e.g - `ignitus-CoreTeam`, `ignitus-AboutPage`.
 
 ## Icons 🎨
-* Use SVG Icons defined in `ignitus-Icons`, if you don't find the icon you want to use download its SVG from `fontAwesome/Material-icons`, please don't forget to give them credits by leaving a comment in the file.
+* Use SVG Icons defined in `ignitus-Icons`, if you don't find the icon you want to use download its SVG from `font-awesome/Material-icons`, please don't forget to give them credits by leaving a comment in the file.
+* Only use the Material Rounded Icons and don't add from any other outside websites. 
  
 ## Types ★
 * Please name Types in `PascalCase`. e.g - [Types](https://github.com/Ignitus/Ignitus-client/blob/master/src/ignitus-AboutPage/ignitus-CoreTeam/types.ts) `TeamItemProps` is written in `PascalCase`.
@@ -46,7 +47,7 @@
 * Please don't use `IDS` in `html` tags.
 * Please use semantic `classNames` that makes some sense about the content inside them.
 * Please use `rem` everywhere instead of `em`, `px`, `vw`.
-* Colours should be written in `hexadecimal` form and should be picked from `colors.ts`, if it is not present there then create a new `const` for that colour. 
+* Colours should be written in `hexadecimal` form and should be picked from `colors.ts`, if it is not present there then create a new `const` for that color. 
 * Please avoid `inline-styles`.
 * CSS properties should be ordered in alphabetical order. 
 
@@ -62,7 +63,7 @@
 
 ## Error
 
-* If you get any err similar to this Node `SASS` could not find a binding for your current environment, try switching node version to `v8.16.2`.
+* If you get any err similarly to this Node `SASS` could not find a binding for your current environment, try switching node version to `v8.16.2`.
 
 ### Design-kit (http://www.ignitus.org/interface)
 
