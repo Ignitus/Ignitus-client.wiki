@@ -11,7 +11,11 @@
 </div>
 
 ## About Ignitus
-I’d like to introduce you to Ignitus (A Non-Profit Organization for the welfare of student community ) that helps students and professionals get handpicked top-quality global research and industrial internships, for free! The students participate in projects and training programs supervised by our experts.
+
+I’d like to introduce you to Ignitus (A Non-Profit Organization for the welfare of student community ) that helps students and professionals get handpicked top-quality global research and industrial internships, for free! 
+
+We are creating a global open-source platform where anyone enrolled in an UG/PG program at any university can look for Internship/Research opportunities, what differentiate us from similar job/internship platforms is our platform is devoted to education involving students/researchers/professors and opportunities related to education only, no involvement of startups/companies/job seekers etc. we are still in a phase of building it but our idea is to act a s an opportunity bridge between students & Universities.
+
 Our only goal is- 'Skyrocketing a students’ career by providing best global opportunities'.
 The platform has got exponential growth after successful internship completion by the associated students with researchers from SAIL (Stanford AI Lab) and Oxford University.
 
