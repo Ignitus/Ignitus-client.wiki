@@ -1,1 +1,0 @@
-**Ignitus is Non-Profit Everyone is welcome to the community.**
