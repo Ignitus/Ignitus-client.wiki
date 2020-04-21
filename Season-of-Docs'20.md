@@ -6,4 +6,6 @@ Ignitus is working on its platform to automate the process of connecting student
 
 Find examples and create How-tos, Walk-throughs, User-Guides for Ignitus Client and Backend.
 Identify technical documentation or improvement to technical documentation. Create a proposal that outlines how you would improve this area of technical documentation content.
-Create a set of short video walkthroughs and tutorials to help onboard new technical collaborators. (Ex. How to get started with the project, what guidelines to follow, etc). Create onboarding/quickstart documentation that new collaborators can use to guide them through the process of improving and creating technical documentation.
+Create onboarding/quickstart documentation that new collaborators can use to guide them through the process of improving and creating technical documentation. Explain the current code structure, guidelines and other details used in the current software. 
+
+For the backend, we need documentation where end-users can have more descriptive and self-explained descriptions that explain the technical and nontechnical people on what situation one should use the endpoint.
