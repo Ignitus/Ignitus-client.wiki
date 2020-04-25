@@ -1,6 +1,6 @@
 ## Potential technical writing project for Season of Docs'20
 
-**Technical Developer Documentation**
+### Technical Developer Documentation
 
 Ignitus is working on its platform to automate the process of connecting students and professors, and to work collaboratively on the research projects, and it will need great documentation. There is also much to improve about our developer documentation overall.
 
@@ -14,3 +14,11 @@ For the backend, we need documentation where end-users can have more descriptive
 **Mentors:** [Divyanshu Rawat](https://github.com/divyanshu-rawat) and [Afelio Padilla](https://github.com/projectAfey)
 
 **Co-mentors:** [Paarmita Bhargava](https://github.com/Paarmita) and [Mayurs](https://github.com/Marvin9)
+
+### Contact methods
+Please feel free to reach out to us with questions. We like to work in the open and together with our community. 
+contact us by using the following channels:
+
+Email: divyanshu.r@outlook.com, paarmita1998@gmail.com
+
+Slack: https://bit.ly/JoinIgnitusSlack.
