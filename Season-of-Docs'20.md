@@ -11,5 +11,6 @@ Create onboarding/quickstart documentation that new collaborators can use to gui
 For the backend, we need documentation where end-users can have more descriptive and self-explained descriptions that explain the technical and nontechnical people on what situation one should use the endpoint.
 
 
-Mentors: [Divyanshu Rawat](https://github.com/divyanshu-rawat) and [Afelio Padilla](https://github.com/projectAfey)
-Co-mentors: [Paarmita Bhargava](https://github.com/Paarmita) and [Mayurs](https://github.com/Marvin9)
+**Mentors:** [Divyanshu Rawat](https://github.com/divyanshu-rawat) and [Afelio Padilla](https://github.com/projectAfey)
+
+**Co-mentors:** [Paarmita Bhargava](https://github.com/Paarmita) and [Mayurs](https://github.com/Marvin9)
